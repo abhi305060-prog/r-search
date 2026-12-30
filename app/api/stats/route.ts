@@ -1,0 +1,1 @@
+import {NextResponse} from 'next/server';import {indexStats} from '@/lib/search';export const runtime='nodejs';export const dynamic='force-dynamic';export function GET(){return NextResponse.json(indexStats(),{headers:{'Cache-Control':'no-store'}})}
